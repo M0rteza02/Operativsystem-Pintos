@@ -1,0 +1,9 @@
+make[1]: *** [../../tests/Make.tests:105: tests/klaar/pfs.output] Interrupt
+make[1]: *** [../../tests/Make.tests:105: tests/userprog/exec-multiple.output] Interrupt
+make[1]: *** [../../tests/Make.tests:105: tests/userprog/exec-missing.output] Interrupt
+make[1]: *** [../../tests/Make.tests:105: tests/userprog/exec-bad-ptr.output] Interrupt
+make[1]: *** [../../tests/Make.tests:105: tests/userprog/wait-simple.output] Interrupt
+make[1]: *** [../../tests/Make.tests:105: tests/userprog/wait-killed.output] Interrupt
+make[1]: *** [../../tests/Make.tests:105: tests/userprog/wait-bad-pid.output] Interrupt
+make[1]: *** [../../tests/Make.tests:105: tests/userprog/wait-twice.output] Interrupt
+make: *** [../Makefile.kernel:10: check] Interrupt

@@ -1,0 +1,18 @@
+{
+    "files.associations": {
+        "stdbool.h": "c",
+        "stdio.h": "c",
+        "type_traits": "c",
+        "*.tcc": "c",
+        "bitset": "c",
+        "streambuf": "c",
+        "system_error": "c",
+        "functional": "c",
+        "core": "c",
+        "camera": "c",
+        "graphicscontext": "c",
+        "operationthread": "c",
+        "transform": "c",
+        "*.txx": "c"
+    }
+}
